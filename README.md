@@ -1,7 +1,5 @@
 # What's poppin? 👋
 
-I'm a **Machine Learning Engineer**, occasional researcher (self-proclaimed), and a programmer who's probably spent more time debugging than actually coding.
-
 I build stuff with **LLMs, generative models, and ML systems**. Sometimes for work, sometimes for research, and sometimes just because I found an interesting paper at 2 AM.
 
 ### 🧠 Current rabbit holes
@@ -48,7 +46,3 @@ No groundbreaking discoveries yet. Just lots of experiments, unfinished notebook
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cuburt&show_icons=true&theme=transparent)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cuburt&layout=compact&theme=transparent)
-
----
-
-*Professional overthinker. Amateur mathematician. Full-time debugger.*
